@@ -8,8 +8,8 @@ A simple C++ game built with raylib featuring three progressive levels:
 
 ## Screenshots
 
-![Level 1](images/level1.png)
-![Maze Level](images/level3-maze.png)
+![gameplay](images/1.png)
+![gameplay](images/2.png)
 
 ## Requirements
 

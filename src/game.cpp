@@ -659,7 +659,12 @@ static const char* SAVE_FILENAME = "game.save";
 bool SaveFileExists()
 {
     std::ifstream f(SAVE_FILENAME);
-    return f.good();
+    if (!f.is_open()) return false;
+    // Must have valid content: at least phase number in valid range
+    int phase = -1;
+    f >> phase;
+    bool valid = (phase >= (int)TUTORIAL_MOVE_WINDOW && phase <= (int)LEVEL_3);
+    return valid;
 }
 
 // Persist enough state to resume the current run later.
